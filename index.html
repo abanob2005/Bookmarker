@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=PT+Sans+Caption:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Bookmarker</title>
+</head>
+
+<body>
+
+
+    <div class="head d-flex justify-content-center align-items-center vh-100 flex-column position-relative">
+        <h1 class="fw-bolder text-center text-capitalize">bookmarker</h1>
+        <div class="input-body w-100 text-center ">
+            <h2> <i class="fa-solid fa-bookmark text-success"></i> Bookmark your favorite sites <i
+                    class="fa-solid fa-bookmark text-warning"></i></h2>
+            <div class="site-name w-100 d-flex flex-column justify-content-center">
+                <label for="bookmarkName" class="pb-2 fw-semibold text-start">
+                    <i class="fa-solid fa-book-bookmark pe-2"></i>
+                    Site Name</label>
+                <input oninput="inputValidation(nameRegex , this)" type="text" placeholder="Bookmark Name"
+                    class="form-control is-invalid" id="bookmarkName" />
+                <p class="text-danger d-none   tran  mt-2 fs-6">Site name must contain at least 3 characters frist one
+                    capital char</p>
+            </div>
+            <div class="site-url w-100 d-flex flex-column justify-content-center">
+                <label for="bookmarkURL" class="pb-2 fw-semibold text-start">
+                    <i class="fa-solid fa-link pe-2"></i>Site URL</label>
+                <input oninput="inputValidation(urlRegex , this)" type="url" placeholder="Website URL"
+                    class="form-control" id="bookmarkURL" />
+                <p class="text-danger d-none   tran  mt-2 fs-6">Site URL must be a valid one</p>
+            </div>
+            <button onclick="addLink()" class="btn btn-primary w-100 mt-4" id="submitBtn">Add</button>
+            <div class="bookmarks mt-5 fw-bolder ">
+                <div class="row p-2 border-bottom border-black bg-white text-center text-capitalize">
+                    <div class=" index col-3">index</div>
+                    <div class=" name col-3">Name</div>
+                    <div class=" vist col-3">Visit</div>
+                    <div class=" delete col-3">Delete</div>
+                </div>
+
+                <div id="container"
+                    class="row p-3 addlink border-bottom border-black bg-white text-center text-capitalize align-items-center">
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    </div>
+    </div>
+    </div>
+
+
+
+    <script src="./js/all.min.js"></script>
+    <script src="./js/bootstrap.bundle.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
